@@ -1,6 +1,8 @@
 from rental_system import RentalError, RentalSystem
 from datetime import date
 
+import utils.transport
+import utils.session
 MENU = """
 1. Upload a vehicle
 2. Show available vehicles

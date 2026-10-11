@@ -27,12 +27,9 @@ build/
 *.egg
 
 # Environment variables & secrets
-.env
-.env.*
 !.env.example
 
 # IDE & Editor files
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -41,3 +38,8 @@ build/
 
 # data
 data/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
+node_modules
